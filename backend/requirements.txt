@@ -1,0 +1,16 @@
+# ---- Núcleo (obligatorio) ----
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+numpy==1.26.4
+
+# ---- Machine Learning (opcional pero recomendado) ----
+# El backend funciona SIN estas dependencias gracias a un fallback en numpy,
+# pero si las instalas usará scikit-learn y PyTorch reales.
+scikit-learn==1.5.2
+
+# ---- Modelos Transformer reales (opcional / pesado) ----
+# Descomenta para activar tokenización BPE real (Hugging Face) y un
+# clasificador en PyTorch. Requiere descargar pesos la primera vez.
+# torch==2.4.1
+# transformers==4.44.2
